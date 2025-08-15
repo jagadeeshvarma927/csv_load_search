@@ -1,0 +1,5 @@
+id,name,email,company,notes
+1,John Doe,john@example.com,Example Co,"Loves cats, coffee"
+2,Jane Smith,jane.smith@example.com,Acme Inc,"Enjoys hiking"
+3,Bob Johnson,bob@acme.com,Acme Inc,"Team lead, likes pizza"
+4,Alice Wu,alice@widgets.com,Widgets LLC,"Remote, writes docs"

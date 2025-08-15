@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CSV Loader & Fuzzy Search</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>CSV Loader + Fuzzy Search</h1>
+
+    <div class="controls">
+      <input id="search" type="search" placeholder="Search... (name, email, company, notes)" />
+      <button id="clear">Clear</button>
+    </div>
+
+    <div id="status">Loading data...</div>
+
+    <table id="results" aria-live="polite">
+      <thead id="thead"></thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </main>
+
+  <!-- Local stubs that load the libraries from CDN if not present -->
+  <script src="papaparse.min.js"></script>
+  <script src="fuse.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
